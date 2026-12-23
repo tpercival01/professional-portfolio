@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/tap-n-sound/:path*",
+      "destination": "https://apps.thomaspercival.dev/tap-n-sound/:path*",
+      "permanent": false
+    }
+  ]
+}
