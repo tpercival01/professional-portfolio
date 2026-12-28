@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomaspercival.dev/sitemap.xml
